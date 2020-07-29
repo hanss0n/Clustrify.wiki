@@ -2,17 +2,6 @@
 
 Spotify offers the functionality to investigate each of their available tracks' features in a wide variaty of categories via their API. We have carefully reviewed each of the different categoriez it offers, and have decided whether to discard, use or alter each of them. The full list of features, as well as Spotify's description of them, can be found [here](https://github.com/hanss0n/Clustrify.wiki.git) (The link also provides the distribution of the different categories).
 
-## Up for debate
-1. How the rescaling should be done. 
-    * For *Loudness*, it should be quite straigt forward (converting decibel between -60 and 0 to 0-1)
-    * Similarly *Tempo* could be capped at 250 (looking at Spotify's distribution graph for this attribute, it seems they draw the line at 250)
-    * It might also be possible to convert Key to [0, 1], I'm not sure, as I have no idea how music works
-    * It is not quite clear what values *Time Signature* can possess as per the [Spotify API reference](https://github.com/hanss0n/Clustrify.wiki.git). One idea is to go though all of the tracks and save min and max values, and converting [min, max] --> [0, 1] (This idea might be applicable to *Tempo* as well). The 'closeness' between two tracks will be affected the *Time Signature* of the other tracks of the list however. I'm not sure that is a problem though?. Other suggestions are welcome. 
-2. Should *Duration* be considered?
-    * In my opinion it should be discarded, since the 'goal' of our application should be to easily find tracks in a playlist. My assumption is that you would then be looking for a specific sound, not necessarily length, of a track. Maybe I'm missing something though. 
-3. Discard/alter *Speechiness*?
-    * For the same reason as *Duration*. We are primarily looking at similarities between musical tracks. Keeping it wouldn't hurt that much though, as our target demographic mostly will be songs anyways. 
-
 ## TLDR:
 Keep:
 * Acousticness
@@ -114,7 +103,6 @@ Spotify Description:
 Spotify Description:
 
     The overall estimated tempo of a track in beats per minute (BPM). In musical terminology, tempo is the speed or pace of a given piece and derives directly from the average beat duration. 
-
 
 ## Time Signature
 **Decision - Discarded**
