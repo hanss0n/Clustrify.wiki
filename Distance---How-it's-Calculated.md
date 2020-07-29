@@ -1,6 +1,6 @@
 # Distance - How it's Calculated
 
-Spotify offers the functionality to investigate each of their available tracks' features in a wide variaty of categories via their API. We have carefully reviewed each of the different categoriez it offers, and have decided whether to discard, use or alter each of them. The full list of features, as well as Spotify's description of them, can be found [here](https://github.com/hanss0n/Clustrify.wiki.git) (The link also provides the distribution of the different categories).
+Spotify offers the functionality to investigate each of their available tracks' features in a wide variaty of categories via their API. We have carefully reviewed each of the different categoriez it offers, and have decided whether to discard, use or alter each of them. The full list of features, as well as Spotify's description of them, can be found [here](https://developer.spotify.com/documentation/web-api/reference/tracks/get-audio-features/) (The link also provides the distribution of the different categories).
 
 ## TLDR:
 Keep:
